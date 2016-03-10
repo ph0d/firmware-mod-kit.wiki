@@ -8,7 +8,7 @@ The extract-firmware.sh works for a lot of stuff. The old-extract works for alot
 
 Sometimes you have to hack about. That's what I call it. Surely a real githubber will skewl me.
 
-But for example on some things I have to manually push in the new verions of binwalk - thank you ttys0 - and also I have integrated sasquatch and jefferson .. thank you again tty. But these are not committed yet as I'm just a script kiddie in training.
+But for example on some things I have to manually push in the new version of binwalk - thank you ttys0 you are a Lord of Coding - and also I have integrated sasquatch and jefferson .. thank you again tty. But these are not committed yet as I'm just a script kiddie in training.
 
 God bless everyone. Hack that firmware people.
 
